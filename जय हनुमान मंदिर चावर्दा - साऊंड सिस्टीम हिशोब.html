@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="mr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>जय हनुमान मंदिर, चावर्दा - साऊंड सिस्टीम हिशोब</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Devanagari & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Devanagari"', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        bhagwa: {
+                            50: '#fff8f1',
+                            100: '#feecdc',
+                            200: '#fcd9bd',
+                            300: '#fdba8c',
+                            400: '#ff8a4c',
+                            500: '#ff5a1f',
+                            600: '#d03801',
+                            700: '#b43403',
+                            800: '#8a2c0d',
+                            900: '#771d1d',
+                            950: '#4a1108',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fffaf5;
+            background-image: radial-gradient(#fed7aa 0.75px, transparent 0.75px);
+            background-size: 20px 20px;
+        }
+        .temple-shadow {
+            box-shadow: 0 10px 25px -5px rgba(208, 56, 1, 0.12), 0 8px 10px -6px rgba(208, 56, 1, 0.08);
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white !important; }
+            .print-shadow-none { box-shadow: none !important; border: 1px solid #ddd !important; }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-orange-200 selection:text-orange-900">
+
+    <!-- Top Sacred Banner -->
+    <div class="bg-gradient-to-r from-bhagwa-800 via-bhagwa-600 to-amber-600 text-white text-center py-2 px-4 text-xs sm:text-sm font-semibold tracking-wide shadow-sm">
+        🚩 ॥ श्री गणेशाय नमः ॥ &nbsp;•&nbsp; ॥ जय बजरंग बली ॥ &nbsp;•&nbsp; ॥ जय हनुमान ॥ 🚩
+    </div>
+
+    <!-- Header Section -->
+    <header class="relative bg-gradient-to-b from-orange-100 via-amber-50 to-transparent border-b border-orange-200/80 pt-6 pb-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto text-center">
+            <!-- Temple Emblem -->
+            <div class="inline-flex items-center justify-center w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-tr from-bhagwa-600 to-amber-500 text-white shadow-lg ring-4 ring-orange-200 mb-3">
+                <svg class="w-9 h-9 sm:w-11 sm:h-11" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L9.5 6H14.5L12 2ZM7 7L5 10H19L17 7H7ZM4 11V13H20V11H4ZM6 14V20H9V16H15V20H18V14H6ZM3 21V22H21V21H3Z"/>
+                </svg>
+            </div>
+
+            <div class="inline-block px-3 py-1 rounded-full bg-orange-200/70 text-bhagwa-900 text-xs sm:text-sm font-bold mb-2">
+                पारदर्शक ग्राम हिशोब पत्रक
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-bhagwa-900 tracking-tight leading-tight">
+                जय हनुमान मंदिर, चावर्दा
+            </h1>
+            <p class="mt-1.5 text-sm sm:text-lg font-semibold text-bhagwa-700">
+                मु. पो. चावर्दा, ता. मोताळा, जि. बुलढाणा
+            </p>
+            <p class="mt-2 max-w-2xl mx-auto text-xs sm:text-base text-gray-600 font-medium">
+                मंदिराच्या नवीन साऊंड सिस्टीमसाठी गावकऱ्यांनी दिलेल्या वर्गणीचा आणि साहित्याच्या खर्चाचा संपूर्ण पारदर्शक लेखाजोखा
+            </p>
+
+            <!-- Quick Navigation Pills -->
+            <nav class="no-print mt-6 flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+                <a href="#summary-section" class="px-4 py-2 rounded-xl bg-white border border-orange-200 text-bhagwa-800 hover:bg-orange-50 text-xs sm:text-sm font-bold shadow-sm transition">
+                    📊 आर्थिक गोषवारा
+                </a>
+                <a href="#equipment-section" class="px-4 py-2 rounded-xl bg-white border border-orange-200 text-bhagwa-800 hover:bg-orange-50 text-xs sm:text-sm font-bold shadow-sm transition">
+                    🔊 साऊंड साहित्य व दर
+                </a>
+                <a href="#bill-section" class="px-4 py-2 rounded-xl bg-white border border-orange-200 text-bhagwa-800 hover:bg-orange-50 text-xs sm:text-sm font-bold shadow-sm transition">
+                    🧾 मूळ पावती (बिल)
+                </a>
+                <a href="#donors-section" class="px-4 py-2 rounded-xl bg-bhagwa-600 text-white hover:bg-bhagwa-700 text-xs sm:text-sm font-bold shadow-sm transition">
+                    🙏 देणगीदार यादी (१२८)
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-10">
+
+        <!-- 1. Financial Summary & Expense Breakdown Section -->
+        <section id="summary-section" aria-labelledby="summary-heading" class="space-y-6">
+            <div class="flex items-center justify-between">
+                <h2 id="summary-heading" class="text-lg sm:text-2xl font-extrabold text-bhagwa-900 flex items-center gap-2">
+                    <span class="w-2 h-7 bg-bhagwa-600 rounded-full inline-block"></span>
+                    एकूण जमा व खर्चाचा हिशोब
+                </h2>
+                <span class="text-xs sm:text-sm font-semibold text-gray-500">दिनांक: ०७ डिसेंबर २०२६</span>
+            </div>
+
+            <!-- 3 Summary Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+                <!-- Card 1: Total Collected -->
+                <div class="bg-white rounded-2xl p-5 border-2 border-emerald-200 shadow-sm print-shadow-none relative overflow-hidden">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">
+                            📌 एकूण जमा वर्गणी
+                        </span>
+                        <span class="text-2xl">💰</span>
+                    </div>
+                    <div class="mt-3">
+                        <p id="summary-total-collected" class="text-3xl sm:text-4xl font-extrabold text-emerald-700">
+                            ₹ ४१,७८६/-
+                        </p>
+                        <p id="summary-donor-count" class="text-xs sm:text-sm text-gray-600 mt-1 font-medium">
+                            एकूण १२८ गावकरी व देणगीदार
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Total Expense -->
+                <div class="bg-white rounded-2xl p-5 border-2 border-orange-200 shadow-sm print-shadow-none relative overflow-hidden">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-orange-700 bg-orange-50 px-2.5 py-1 rounded-lg">
+                            ➖ एकूण खर्च
+                        </span>
+                        <span class="text-2xl">🧾</span>
+                    </div>
+                    <div class="mt-3">
+                        <p id="summary-total-expense" class="text-3xl sm:text-4xl font-extrabold text-orange-700">
+                            ₹ ४१,७७५/-
+                        </p>
+                        <p class="text-xs sm:text-sm text-gray-600 mt-1 font-medium">
+                            साऊंड सिस्टीम + फिटिंग व इतर खर्च
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Remaining Balance -->
+                <div class="bg-gradient-to-br from-amber-50 to-orange-100 rounded-2xl p-5 border-2 border-amber-400 shadow-sm print-shadow-none relative overflow-hidden">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-bhagwa-900 bg-white/80 px-2.5 py-1 rounded-lg">
+                            💰 उरलेली शिल्लक रक्कम
+                        </span>
+                        <span class="text-2xl">🏛️</span>
+                    </div>
+                    <div class="mt-3">
+                        <p id="summary-balance" class="text-3xl sm:text-4xl font-extrabold text-bhagwa-900">
+                            ₹ ११/-
+                        </p>
+                        <p class="text-xs sm:text-sm text-bhagwa-800 mt-1 font-semibold">
+                            (₹ ४१,७८६ जमा − ₹ ४१,७७५ एकूण खर्च)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Expense Breakdown Card (खर्चाचा तपशील) -->
+            <div class="bg-white rounded-2xl border-2 border-orange-200 shadow-sm overflow-hidden">
+                <div class="bg-gradient-to-r from-bhagwa-900 to-bhagwa-800 text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-extrabold flex items-center gap-2">
+                        <span>📋</span>
+                        <span>खर्चाचा तपशील (Expense Breakdown)</span>
+                    </h3>
+                    <span class="text-xs bg-white/15 border border-white/25 px-3 py-1 rounded-full font-semibold text-amber-100">
+                        संपूर्ण पारदर्शक लेखाजोखा
+                    </span>
+                </div>
+
+                <div class="p-4 sm:p-6 divide-y divide-orange-100">
+                    <!-- Expense Item 1 -->
+                    <div class="py-3.5 first:pt-0 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div class="space-y-1">
+                            <p class="text-sm sm:text-base font-extrabold text-gray-900 flex items-center gap-2">
+                                <span>🔊</span>
+                                <span>साउंड सिस्टीम (शशिकांत सिने रेडिओ, अकोला)</span>
+                            </p>
+                            <p class="text-xs sm:text-sm text-bhagwa-800 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1 inline-block font-medium">
+                                मूळ रक्कम ₹ ३९,९३०/- होती, परंतु दुकानदाराला ₹ ३९,८००/- देण्यात आले
+                            </p>
+                        </div>
+                        <div class="text-left sm:text-right font-extrabold text-base sm:text-lg text-gray-900 whitespace-nowrap pl-6 sm:pl-0">
+                            ₹ ३९,८००/-
+                        </div>
+                    </div>
+
+                    <!-- Expense Item 2 -->
+                    <div class="py-3.5 flex items-center justify-between gap-2">
+                        <p class="text-sm sm:text-base font-bold text-gray-900 flex items-center gap-2">
+                            <span>💡</span>
+                            <span>लाईट फिटिंग सामान</span>
+                        </p>
+                        <span class="font-extrabold text-base sm:text-lg text-gray-900 whitespace-nowrap">
+                            ₹ ४००/-
+                        </span>
+                    </div>
+
+                    <!-- Expense Item 3 -->
+                    <div class="py-3.5 flex items-center justify-between gap-2">
+                        <p class="text-sm sm:text-base font-bold text-gray-900 flex items-center gap-2">
+                            <span>🛠️</span>
+                            <span>वेल्डिंग व किरकोळ साहित्य</span>
+                        </p>
+                        <span class="font-extrabold text-base sm:text-lg text-gray-900 whitespace-nowrap">
+                            ₹ १,५००/-
+                        </span>
+                    </div>
+
+                    <!-- Expense Item 4 -->
+                    <div class="py-3.5 last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <div>
+                            <p class="text-sm sm:text-base font-bold text-gray-900 flex items-center gap-2">
+                                <span>🔌</span>
+                                <span>युनिट (भोंगा) वायर</span>
+                            </p>
+                            <p class="text-xs text-gray-600 pl-6">(वायर कमी पडल्याने आणली)</p>
+                        </div>
+                        <span class="font-extrabold text-base sm:text-lg text-gray-900 whitespace-nowrap pl-6 sm:pl-0">
+                            ₹ ७५/-
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Final Calculation Summary Bar -->
+                <div class="bg-orange-50 border-t-2 border-orange-200 px-5 py-4 space-y-2.5 text-xs sm:text-sm">
+                    <div class="flex items-center justify-between font-bold text-gray-700">
+                        <span>📌 एकूण जमा वर्गणी:</span>
+                        <span class="text-emerald-700 font-extrabold text-base">₹ ४१,७८६/-</span>
+                    </div>
+                    <div class="flex items-center justify-between font-bold text-gray-700">
+                        <span>➖ एकूण खर्च (₹ ३९,८०० + ₹ ४०० + ₹ १,५०० + ₹ ७५):</span>
+                        <span class="text-orange-700 font-extrabold text-base">₹ ४१,७७५/-</span>
+                    </div>
+                    <div class="pt-2.5 border-t border-orange-200 flex items-center justify-between font-extrabold text-bhagwa-900 text-sm sm:text-base">
+                        <span>💰 उरलेली शिल्लक रक्कम (₹ ४१,७८६ − ₹ ४१,७७५):</span>
+                        <span class="bg-amber-200 border border-amber-400 px-3.5 py-1 rounded-xl text-bhagwa-950 text-base sm:text-lg shadow-sm">
+                            ₹ ११/-
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Devotional Gratitude & Prayer Banner -->
+            <div class="bg-gradient-to-r from-amber-100 via-orange-100 to-amber-100 rounded-2xl p-4 sm:p-5 border-2 border-amber-300 shadow-sm text-center">
+                <p class="text-sm sm:text-base font-extrabold text-bhagwa-900 leading-relaxed">
+                    "मंदिराच्या सेवेसाठी आणि गावाच्या एकजुटीसाठी सर्वांनी दिलेला प्रतिसाद असाच कायम राहो, हीच हनुमान चरणी प्रार्थना! 🙏✨"
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Sound System Equipment & Prices Gallery -->
+        <section id="equipment-section" aria-labelledby="equipment-heading" class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <h2 id="equipment-heading" class="text-lg sm:text-2xl font-extrabold text-bhagwa-900 flex items-center gap-2">
+                    <span class="w-2 h-7 bg-bhagwa-600 rounded-full inline-block"></span>
+                    खरेदी केलेले साऊंड सिस्टीम साहित्य व किंमत
+                </h2>
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-orange-100 text-bhagwa-800 w-fit">
+                    कंपनी: AHUJA (अहुजा)
+                </span>
+            </div>
+
+            <!-- Equipment Cards Grid (Each image has exact price directly underneath) -->
+            <div id="equipment-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                <!-- Cards injected dynamically by JS -->
+            </div>
+
+            <!-- Equipment Total Footer Bar -->
+            <div class="bg-bhagwa-900 text-white rounded-2xl p-4 sm:p-5 shadow-md flex flex-col sm:flex-row items-center justify-between gap-3">
+                <div class="text-center sm:text-left">
+                    <p class="text-amber-200 text-xs sm:text-sm font-medium">साहित्य बिलाची मूळ बेरीज: ₹ ३९,९३०/- (१२५० + १२५० + १८७०० + ८६०० + ८६०० + १४०० + १३०)</p>
+                    <p class="text-xs text-amber-100/90 mt-0.5 font-semibold">टीप: मूळ रक्कम ₹ ३९,९३०/- होती, परंतु दुकानदाराला ₹ ३९,८००/- देण्यात आले.</p>
+                </div>
+                <div class="bg-white text-bhagwa-900 px-5 py-2 rounded-xl font-extrabold text-base sm:text-lg shadow-inner whitespace-nowrap">
+                    दुकानदारास दिलेली रक्कम: ₹ ३९,८००/-
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Original Shop Bill Section -->
+        <section id="bill-section" aria-labelledby="bill-heading" class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <h2 id="bill-heading" class="text-lg sm:text-2xl font-extrabold text-bhagwa-900 flex items-center gap-2">
+                    <span class="w-2 h-7 bg-bhagwa-600 rounded-full inline-block"></span>
+                    अधिकृत खरेदी पावती (मूळ बिल)
+                </h2>
+                <span class="text-xs sm:text-sm font-semibold text-bhagwa-700">
+                    शशिकांत सिने रेडिओ, गांधी चौक, अकोला (बिल क्र. १९३०)
+                </span>
+            </div>
+
+            <div class="bg-white rounded-2xl border-2 border-orange-200 p-4 sm:p-6 temple-shadow">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Bill Image with Zoom Modal Trigger -->
+                    <div class="lg:col-span-5 flex flex-col items-center">
+                        <div onclick="openBillModal()" class="group relative cursor-zoom-in rounded-xl overflow-hidden border-2 border-orange-300 shadow-md bg-gray-50 w-full max-w-sm">
+                            <img src="1000410253.jpg" 
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x800/fff7ed/9a3412?text=%E0%A4%AE%E0%A5%82%E0%A4%B3+%E0%A4%AA%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%80+(%E0%A4%AC%E0%A4%BF%E0%A4%B2+%E0%A4%95%E0%A5%8D%E0%A4%B0.+1930)';"
+                                 alt="शशिकांत सिने रेडिओ अकोला मूळ बिल क्रमांक 1930" 
+                                 class="w-full h-auto object-contain transition duration-300 group-hover:scale-[1.02]">
+                            <div class="absolute bottom-3 inset-x-3 bg-black/75 text-white text-xs font-semibold py-2 px-3 rounded-lg text-center backdrop-blur-sm flex items-center justify-center gap-1.5">
+                                <span>🔍</span> बिल मोठे करून पाहण्यासाठी क्लिक करा
+                            </div>
+                        </div>
+                        <p class="mt-2.5 text-center text-xs font-bold text-gray-600">
+                            पावती नं. १९३० • दिनांक: ७-१२-२०२६ • जय हनुमान मंदिर चावर्दा
+                        </p>
+                    </div>
+
+                    <!-- Structured Bill Details Table -->
+                    <div class="lg:col-span-7 space-y-4">
+                        <div class="bg-orange-50/70 rounded-xl p-4 border border-orange-200">
+                            <h3 class="font-bold text-bhagwa-900 text-base sm:text-lg">शशिकांत सिने रेडिओ, अकोला</h3>
+                            <p class="text-xs sm:text-sm text-gray-600">जैन मंदिरासमोर, गांधी चौक, अकोला (महाराष्ट्र) • मो. 9423235678</p>
+                            <div class="mt-2 pt-2 border-t border-orange-200/70 flex flex-wrap gap-x-6 gap-y-1 text-xs sm:text-sm">
+                                <span><strong>ग्राहक:</strong> जय हनुमान मंदिर, चावर्दा</span>
+                                <span><strong>ता.</strong> मोताळा, <strong>जि.</strong> बुलढाणा</span>
+                            </div>
+                        </div>
+
+                        <div class="overflow-x-auto rounded-xl border border-gray-200">
+                            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                <thead>
+                                    <tr class="bg-bhagwa-800 text-white">
+                                        <th class="py-2.5 px-3 font-semibold">अ.क्र.</th>
+                                        <th class="py-2.5 px-3 font-semibold">साहित्याचे नाव</th>
+                                        <th class="py-2.5 px-3 font-semibold text-center">नग</th>
+                                        <th class="py-2.5 px-3 font-semibold text-right">रक्कम (₹)</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-200 bg-white">
+                                    <tr>
+                                        <td class="py-2.5 px-3 font-medium">१</td>
+                                        <td class="py-2.5 px-3 font-semibold">Ahuja PA Amplifier (SSA-250DP)</td>
+                                        <td class="py-2.5 px-3 text-center">१</td>
+                                        <td class="py-2.5 px-3 text-right font-bold">₹ १८,७००/-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-3 font-medium">२</td>
+                                        <td class="py-2.5 px-3 font-semibold">Ahuja Speaker Box (SRX-220) (₹ ८,६०० × २)</td>
+                                        <td class="py-2.5 px-3 text-center">२</td>
+                                        <td class="py-2.5 px-3 text-right font-bold">₹ १७,२००/-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-3 font-medium">३</td>
+                                        <td class="py-2.5 px-3 font-semibold">Ahuja PA Driver Unit (AU-60)</td>
+                                        <td class="py-2.5 px-3 text-center">१</td>
+                                        <td class="py-2.5 px-3 text-right font-bold">₹ १,४००/-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-3 font-medium">४</td>
+                                        <td class="py-2.5 px-3 font-semibold">Ahuja Mic (AUD-97XLR) (₹ १,२५० × २)</td>
+                                        <td class="py-2.5 px-3 text-center">२</td>
+                                        <td class="py-2.5 px-3 text-right font-bold">₹ २,५००/-</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-2.5 px-3 font-medium">५</td>
+                                        <td class="py-2.5 px-3 font-semibold">G.S. Horn T (युनिट टी)</td>
+                                        <td class="py-2.5 px-3 text-center">१</td>
+                                        <td class="py-2.5 px-3 text-right font-bold">₹ १३०/-</td>
+                                    </tr>
+                                </tbody>
+                                <tfoot>
+                                    <tr class="bg-orange-50/70 font-bold text-gray-700 border-t-2 border-orange-300">
+                                        <td colspan="3" class="py-2 px-3 text-right">मूळ पावती रक्कम:</td>
+                                        <td class="py-2 px-3 text-right">₹ ३९,९३०/-</td>
+                                    </tr>
+                                    <tr class="bg-emerald-50 font-extrabold text-bhagwa-900 border-t border-orange-200">
+                                        <td colspan="3" class="py-2.5 px-3 text-right">दुकानदारास दिलेली अंतिम रक्कम (₹ १३० सूट):</td>
+                                        <td class="py-2.5 px-3 text-right text-base text-emerald-700">₹ ३९,८००/-</td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+
+                        <!-- Payment Mode Box -->
+                        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5 space-y-2">
+                            <p class="text-xs font-bold text-emerald-900">💳 बिल अदा केल्याचा तपशील (Payment Details):</p>
+                            <div class="grid grid-cols-2 gap-2 text-xs sm:text-sm">
+                                <div class="bg-white p-2.5 rounded-lg border border-emerald-100">
+                                    <span class="text-gray-500 block text-xs">रोख (Cash):</span>
+                                    <span class="font-extrabold text-gray-900">₹ ६,०००/-</span>
+                                </div>
+                                <div class="bg-white p-2.5 rounded-lg border border-emerald-100">
+                                    <span class="text-gray-500 block text-xs">ऑनलाईन (Online):</span>
+                                    <span class="font-extrabold text-gray-900">₹ ३३,९३०/-</span>
+                                </div>
+                            </div>
+                            <p class="text-[11px] sm:text-xs text-bhagwa-900 font-semibold bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5">
+                                ℹ️ मूळ रक्कम ₹ ३९,९३०/- होती, परंतु तडजोडीनंतर दुकानदाराला एकूण ₹ ३९,८००/- देण्यात आले.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Villagers & Donors Contribution List Section -->
+        <section id="donors-section" aria-labelledby="donors-heading" class="space-y-4">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                <div>
+                    <h2 id="donors-heading" class="text-lg sm:text-2xl font-extrabold text-bhagwa-900 flex items-center gap-2">
+                        <span class="w-2 h-7 bg-bhagwa-600 rounded-full inline-block"></span>
+                        वर्गणी देणाऱ्या गावकऱ्यांची यादी
+                    </h2>
+                    <p class="text-xs sm:text-sm text-gray-600 mt-0.5">
+                        तुमचे नाव किंवा रक्कम तपासण्यासाठी खालील सर्च बॉक्सचा वापर करा
+                    </p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="no-print flex flex-wrap items-center gap-2">
+                    <button onclick="downloadCSV()" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition flex items-center gap-1.5">
+                        <span>📥</span> यादी डाऊनलोड (CSV)
+                    </button>
+                    <button onclick="window.print()" class="px-3.5 py-2 rounded-xl bg-gray-800 hover:bg-gray-900 text-white text-xs sm:text-sm font-bold shadow-sm transition flex items-center gap-1.5">
+                        <span>🖨️</span> प्रिंट काढा
+                    </button>
+                </div>
+            </div>
+
+            <!-- Search and Filter Controls -->
+            <div class="no-print bg-white p-4 rounded-2xl border border-orange-200 shadow-sm space-y-3">
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                    <!-- Search Input -->
+                    <div class="sm:col-span-7 relative">
+                        <span class="absolute inset-y-0 left-3.5 flex items-center text-gray-400">🔍</span>
+                        <input type="text" id="search-input" placeholder="नाव टाइप करा (उदा. पाटील, थोरात, विटोकार, सरपंच...)" 
+                               class="w-full pl-10 pr-9 py-2.5 rounded-xl border border-gray-300 focus:border-bhagwa-500 focus:ring-2 focus:ring-bhagwa-200 outline-none text-sm font-medium">
+                        <button id="clear-search" onclick="clearSearch()" class="hidden absolute inset-y-0 right-3 flex items-center text-gray-400 hover:text-gray-700 font-bold text-sm">
+                            ✕
+                        </button>
+                    </div>
+
+                    <!-- Amount Filter Dropdown -->
+                    <div class="sm:col-span-5">
+                        <select id="amount-filter" class="w-full py-2.5 px-3.5 rounded-xl border border-gray-300 focus:border-bhagwa-500 focus:ring-2 focus:ring-bhagwa-200 outline-none text-sm font-semibold bg-white text-gray-700">
+                            <option value="all">सर्व रकमा दाखवा (एकूण १२८)</option>
+                            <option value="1000plus">₹ १,००० व त्यावरील देणगी</option>
+                            <option value="500to999">₹ ५०० ते ₹ ९९९ पर्यंत</option>
+                            <option value="200to499">₹ २०० ते ₹ ४९९ पर्यंत</option>
+                            <option value="below200">₹ २०० पेक्षा कमी (₹ १०० - ₹ १५१)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Live Filtered Stats -->
+                <div class="flex flex-wrap items-center justify-between text-xs sm:text-sm pt-1 border-t border-gray-100 text-gray-600">
+                    <span>दिसत असलेली नावे: <strong id="filtered-count" class="text-bhagwa-800">१२८</strong></span>
+                    <span>निवडलेल्या यादीची बेरीज: <strong id="filtered-total" class="text-emerald-700">₹ ४१,७८६/-</strong></span>
+                </div>
+            </div>
+
+            <!-- Responsive Table Container -->
+            <div class="bg-white rounded-2xl border-2 border-orange-200 overflow-hidden temple-shadow">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-gradient-to-r from-bhagwa-800 to-bhagwa-700 text-white text-xs sm:text-sm">
+                                <th class="py-3.5 px-3 sm:px-5 font-bold w-16 sm:w-20 text-center">अ.क्र.</th>
+                                <th class="py-3.5 px-3 sm:px-5 font-bold">देणगीदाराचे पूर्ण नाव</th>
+                                <th class="py-3.5 px-3 sm:px-5 font-bold text-right w-28 sm:w-36">वर्गणी (₹)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="donors-table-body" class="divide-y divide-orange-100 text-sm sm:text-base">
+                            <!-- Rows injected dynamically by JS -->
+                        </tbody>
+                        <tfoot>
+                            <tr class="bg-amber-100/90 border-t-2 border-bhagwa-400 font-extrabold text-bhagwa-950 text-base sm:text-lg">
+                                <td colspan="2" class="py-4 px-3 sm:px-5 text-right">
+                                    एकूण जमा वर्गणी (सर्व १२८ देणगीदार):
+                                </td>
+                                <td id="table-footer-total" class="py-4 px-3 sm:px-5 text-right text-emerald-800 whitespace-nowrap">
+                                    ₹ ४१,७८६/-
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <!-- Empty Search State -->
+                <div id="empty-state" class="hidden py-12 px-4 text-center">
+                    <p class="text-3xl mb-2">🙏</p>
+                    <p class="text-base font-bold text-gray-700">या नावाची कोणतीही नोंद आढळली नाही.</p>
+                    <p class="text-xs sm:text-sm text-gray-500 mt-1">कृपया वेगळे नाव टाकून पहा किंवा फिल्टर बदला.</p>
+                    <button onclick="clearSearch()" class="mt-4 px-4 py-2 rounded-xl bg-bhagwa-600 text-white text-xs sm:text-sm font-bold">
+                        सर्व यादी पुन्हा पहा
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bill Zoom Modal -->
+    <div id="bill-modal" onclick="closeBillModal()" class="no-print fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm items-center justify-center p-4">
+        <div onclick="event.stopPropagation()" class="relative max-w-2xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl">
+            <div class="flex items-center justify-between px-4 py-3 bg-bhagwa-900 text-white">
+                <span class="text-sm font-bold">🧾 मूळ पावती (बिल क्र. १९३०) — शशिकांत सिने रेडिओ, अकोला</span>
+                <button onclick="closeBillModal()" class="px-3 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-bold">
+                    बंद करा ✕
+                </button>
+            </div>
+            <div class="p-3 max-h-[82vh] overflow-auto bg-gray-100 flex justify-center">
+                <img src="/Images/bill.jpg"
+                     alt="मूळ बिल मोठे दृश्य"
+                     class="w-full h-auto object-contain rounded-lg">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-bhagwa-900 text-amber-100 mt-12 py-8 px-4 border-t-4 border-amber-500">
+        <div class="max-w-5xl mx-auto text-center space-y-2.5">
+            <p class="text-lg sm:text-xl font-extrabold text-white">
+                🚩 जय हनुमान मंदिर, चावर्दा 🚩
+            </p>
+            <p class="text-xs sm:text-sm text-amber-200/90 font-medium">
+                मु. पो. चावर्दा, ता. मोताळा, जि. बुलढाणा • पारदर्शक ग्राम हिशोब पत्रक
+            </p>
+            <p class="text-xs text-amber-100/80">
+                एकूण जमा: ₹ ४१,७८६/- &nbsp;|&nbsp; एकूण खर्च: ₹ ४१,७७५/- &nbsp;|&nbsp; उरलेली शिल्लक: ₹ ११/-
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const equipmentList = [
+            {
+                label: "Mic 1 (माईक १)",
+                name: "Ahuja Mic (AUD-97XLR)",
+                price: 1250,
+                img: "./Images/Mic1.jpg",
+                fallback: "https://placehold.co/400x300/fff7ed/9a3412?text=Mic+1+(Rs.+1250)"
+            },
+            {
+                label: "Mic 2 (माईक २)",
+                name: "Ahuja Mic (AUD-97XLR)",
+                price: 1250,
+                img: "./Images/Mic1.jpg",
+                fallback: "https://placehold.co/400x300/fff7ed/9a3412?text=Mic+2+(Rs.+1250)"
+            },
+            {
+                label: "Amplifier (अँप्लिफायर)",
+                name: "Ahuja PA Amplifier (SSA-250DP)",
+                price: 18700,
+                img: "./Images/ampli.jpg",
+                fallback: "https://placehold.co/400x300/fff7ed/9a3412?text=Amplifier+(Rs.+18700)"
+            },
+            {
+                label: "Speaker box 1 (स्पीकर बॉक्स १)",
+                name: "Ahuja Speaker Box (SRX-220)",
+                price: 8600,
+                img: "./Images/speaker1.jpg",
+                fallback: "https://placehold.co/400x300/fff7ed/9a3412?text=Speaker+Box+1+(Rs.+8600)"
+            },
+            {
+                label: "Speaker box 2 (स्पीकर बॉक्स २)",
+                name: "Ahuja Speaker Box (SRX-220)",
+                price: 8600,
+                img: "./Images/speaker2.jpg",
+                fallback: "https://placehold.co/400x300/fff7ed/9a3412?text=Speaker+Box+2+(Rs.+8600)"
+            },
+            {
+                label: "Unit box (युनिट बॉक्स)",
+                name: "Ahuja PA Driver Unit (AU-60)",
+                price: 1400,
+                img: "./Images/unit.jpg",
+                fallback: "https://placehold.co/400x300/fff7ed/9a3412?text=Unit+Box+(Rs.+1400)"
+            },
+            {
+                label: "Unit T (युनिट टी)",
+                name: "G.S. Horn T",
+                price: 130,
+                img: "1000410253.jpg",
+                fallback: "https://placehold.co/400x300/fff7ed/9a3412?text=Unit+T+(Rs.+130)"
+            }
+        ];
+
+        const donorsData = [
+            { name: "सुधाकर संपत थटार", amount: 501 },
+            { name: "विष्णु श्रावण गिरी", amount: 1001 },
+            { name: "गणेश दिनकर जलमकर", amount: 101 },
+            { name: "योगेश मनोहर गिरी", amount: 1111 },
+            { name: "गोपाल रमेश थोरात", amount: 251 },
+            { name: "अमोल शांताराम पढार", amount: 501 },
+            { name: "उमेश गणेश वाघ", amount: 100 },
+            { name: "सूर्याजी त्रंबक पाटील", amount: 201 },
+            { name: "विजय भास्कर थोरात", amount: 251 },
+            { name: "युवराज थोरात (सरपंच )", amount: 501 },
+            { name: "रणजित संतोष पुरी", amount: 201 },
+            { name: "संतोष सुरेश पाटील", amount: 501 },
+            { name: "प्रमोद गंजिधर फरपट", amount: 251 },
+            { name: "संजय रामधन फरपट", amount: 251 },
+            { name: "निलेश अर्जुन पाटील", amount: 101 },
+            { name: "रोहन कैलास पाटील", amount: 201 },
+            { name: "रवींद्र शामराव चिम", amount: 201 },
+            { name: "दिनेश देविदास भोकरे", amount: 501 },
+            { name: "भोजराज भास्कर थोरात", amount: 201 },
+            { name: "सुमित काशिनाथ विटोकार", amount: 511 },
+            { name: "योगेश बाबुराव पाटील", amount: 200 },
+            { name: "संदेश सुनील वाघ", amount: 201 },
+            { name: "शिवाजी दिनकर अंबुस्कर", amount: 251 },
+            { name: "मुरलीधर रामधन फरपट", amount: 251 },
+            { name: "अनिल दिनकर पाटील", amount: 501 },
+            { name: "राहुल प्रल्हाद इंगळे", amount: 101 },
+            { name: "विकास अशोक विटोकार", amount: 251 },
+            { name: "ईश्वर श्रावण पाटील", amount: 251 },
+            { name: "संदीप प्रल्हाद भोकरे", amount: 501 },
+            { name: "संभाजी भिवसन पढार", amount: 511 },
+            { name: "अमोल सुधाकर विटोकार", amount: 351 },
+            { name: "सतीश भास्कर इंगळे", amount: 101 },
+            { name: "परशुराम वामन भोकरे", amount: 251 },
+            { name: "दिपक धनराज थोरात", amount: 511 },
+            { name: "गजानन काशिनाथ विटोकार", amount: 211 },
+            { name: "दिनकर निनू पाटील", amount: 101 },
+            { name: "देवानंद वासुदेव पाटील", amount: 200 },
+            { name: "सागर कैलास (प्रल्हाद)पाटील", amount: 501 },
+            { name: "उमेश शेषराव सोनुने", amount: 101 },
+            { name: "गजानन प्रल्हाद पाटील", amount: 501 },
+            { name: "रवींद्र शेनफळ खुरपडे", amount: 501 },
+            { name: "अमोल भास्कर पालवे", amount: 501 },
+            { name: "नवलाजी दिनकर पाटील", amount: 501 },
+            { name: "गुप्त देणगी", amount: 251 },
+            { name: "गजानन नामदेव चिम", amount: 151 },
+            { name: "विलास दिनकर पाटील", amount: 351 },
+            { name: "दादाराव गजमल पाटील", amount: 201 },
+            { name: "लखन राजाराम पाटील", amount: 251 },
+            { name: "संजय सुखदेव पाटील", amount: 501 },
+            { name: "सुरेश एकनाथ थोरात", amount: 251 },
+            { name: "सुमित देवलाल अमृतकर", amount: 251 },
+            { name: "रमेश एकनाथ पाटील (निफाड सर )", amount: 201 },
+            { name: "सागर कैलास पाटील", amount: 251 },
+            { name: "दिपक जनार्धन पाटील", amount: 501 },
+            { name: "मनोहर आसाराम वाघ", amount: 200 },
+            { name: "प्रवीण प्रल्हाद पाटील (सर )", amount: 1000 },
+            { name: "सोपान एकनाथ भोकरे", amount: 501 },
+            { name: "मनोज मधुकर भोकरे", amount: 201 },
+            { name: "गणेश प्रभाकर पाटील", amount: 251 },
+            { name: "गौरव विलास गावंडे", amount: 201 },
+            { name: "आश्विनकुमार प्रवीण पाटील", amount: 501 },
+            { name: "संदीप प्रल्हाद पालवे", amount: 201 },
+            { name: "गजानन तुकाराम थोरात", amount: 501 },
+            { name: "प्रदीप ज्ञानदेव पाटील", amount: 201 },
+            { name: "सुपडा शिवराम पाटील", amount: 201 },
+            { name: "कपिल भादु (सिताराम )पाटील", amount: 251 },
+            { name: "मराठी शाळा चावरदा (सर )", amount: 251 },
+            { name: "रामचंद्र शेनफड खुरपडे", amount: 501 },
+            { name: "गुणवंत दौलत पाटील", amount: 501 },
+            { name: "तुषार सुनील पाटील", amount: 101 },
+            { name: "गजानन दत्तू पाटील", amount: 500 },
+            { name: "रवींद्र रामभाऊ पाटील", amount: 500 },
+            { name: "किरण संताजी पाटील (पोलीस पाटील )", amount: 501 },
+            { name: "रवींद्र दत्तू पाटील", amount: 501 },
+            { name: "अनिल भास्कर पाटील", amount: 251 },
+            { name: "अजय वामन अंबुस्कर", amount: 101 },
+            { name: "मधुकर जगन्नाथ सोनुने", amount: 101 },
+            { name: "नितीन भानुदास थोरात", amount: 101 },
+            { name: "सुरेश गुणाजी पाटील", amount: 201 },
+            { name: "अरुण नथू थोरात", amount: 251 },
+            { name: "उमेश वासुदेव पाटील", amount: 101 },
+            { name: "प्रशांत पुरुषोत्तम थोरात", amount: 100 },
+            { name: "पुंडलिक राजाराम पाटील", amount: 100 },
+            { name: "भगवान पंढरी थोरात", amount: 200 },
+            { name: "दिलीप शामराव ठोबरे", amount: 100 },
+            { name: "समाधान रामदास पाटील", amount: 100 },
+            { name: "गजानन वासुदेव पाटील", amount: 200 },
+            { name: "संदीप धनराज पाटील", amount: 100 },
+            { name: "अनिल समाधान पाटील", amount: 500 },
+            { name: "दिलीप गजमल पाटील", amount: 100 },
+            { name: "रामा चांगो पालवे", amount: 200 },
+            { name: "भावराव जगदेव पाटील", amount: 100 },
+            { name: "अमित सुरेश पाटील", amount: 100 },
+            { name: "संजय समाधान पाटील", amount: 200 },
+            { name: "शिवाजी निंबाजी फरपट", amount: 200 },
+            { name: "संजय भास्कर पाटील", amount: 201 },
+            { name: "गणेश देवचेद पाटील", amount: 100 },
+            { name: "करण कैलास काळे", amount: 200 },
+            { name: "सुधाकर पंढरी सोनुने", amount: 101 },
+            { name: "रामचंद्र दौलात पाटील", amount: 100 },
+            { name: "वसंता भिका पाटील", amount: 200 },
+            { name: "धनराज पुरुषोत्तम पाटील", amount: 200 },
+            { name: "पवन संतोष पाटील", amount: 100 },
+            { name: "श्रीकृष्ण मधुकर अंबुस्कर", amount: 201 },
+            { name: "संजय वामन अंबुस्कर", amount: 100 },
+            { name: "प्रकाश शिवाजी पाटील", amount: 500 },
+            { name: "शंकर निनू पाटील", amount: 100 },
+            { name: "संजय बाबुराव पाटील", amount: 200 },
+            { name: "भास्कर रामकृष्ण पाटील", amount: 200 },
+            { name: "देवानंद सुधाकर थोरात", amount: 200 },
+            { name: "भिका श्रीपत पालवे", amount: 101 },
+            { name: "धिरेंद्र संभाजी पाटील", amount: 100 },
+            { name: "मधुकर विठ्ठल आठठे", amount: 100 },
+            { name: "विरेंद्र संभाजी पाटील", amount: 200 },
+            { name: "उल्हास वसंताराव पाटील", amount: 100 },
+            { name: "भिका विठ्ठल आठठे", amount: 300 },
+            { name: "डॉ. अमोल विजय पाटील", amount: 501 },
+            { name: "अरुण बाबुराव विटोकार", amount: 201 },
+            { name: "योगेश गणेश वाघ", amount: 251 },
+            { name: "लक्ष्मन  त्रंबक पाटील", amount: 501 },
+            { name: "सुनील जनार्धन पाटील", amount: 501 },
+            { name: "युवराज पुरुषोत्तम थोरात (वैयक्तिक)", amount: 4000 },
+            { name: "योगेश कमलाकर पालवे", amount: 1000 },
+            { name: "प्रवीण राजाराम पाटील", amount: 101 },
+            { name: "संदीप संतोष पुरी", amount: 201 },
+            { name: "ऋषिकेश सुनील काळे", amount: 500 },
+            { name: "विशाल सोपान पाटील", amount: 201 },
+            { name: "(गोलू )प्रशांत देवानंद पाटील", amount: 1301 }
+        ];
+
+        function toMarathiDigits(num) {
+            const map = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+            return String(num).replace(/\d/g, d => map[d]);
+        }
+
+        function formatINR(num) {
+            return "₹ " + toMarathiDigits(Number(num).toLocaleString("en-IN")) + "/-";
+        }
+
+        function renderEquipment() {
+            const grid = document.getElementById("equipment-grid");
+            grid.innerHTML = equipmentList.map(item => `
+                <div class="bg-white rounded-2xl border border-orange-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <div class="h-44 bg-gray-50 flex items-center justify-center p-3 border-b border-orange-100">
+                        <img src="${item.img}"
+                             onerror="this.onerror=null; this.src='${item.fallback}';"
+                             alt="${item.label}"
+                             class="max-h-full max-w-full object-contain">
+                    </div>
+                    <div class="p-4 text-center flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm sm:text-base font-extrabold text-bhagwa-900">${item.label}</p>
+                            <p class="text-xs text-gray-500 mt-0.5">${item.name}</p>
+                        </div>
+                        <div class="mt-3 pt-2.5 border-t border-orange-100">
+                            <span class="inline-block bg-emerald-50 text-emerald-800 border border-emerald-200 px-3.5 py-1 rounded-xl font-extrabold text-base sm:text-lg">
+                                ${formatINR(item.price)}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function getFilteredDonors() {
+            const query = document.getElementById("search-input").value.trim().toLowerCase();
+            const filter = document.getElementById("amount-filter").value;
+
+            return donorsData
+                .map((d, idx) => ({ ...d, srNo: idx + 1 }))
+                .filter(d => {
+                    const matchesName = !query || d.name.toLowerCase().includes(query);
+                    let matchesAmount = true;
+                    if (filter === "1000plus") matchesAmount = d.amount >= 1000;
+                    else if (filter === "500to999") matchesAmount = d.amount >= 500 && d.amount < 1000;
+                    else if (filter === "200to499") matchesAmount = d.amount >= 200 && d.amount < 500;
+                    else if (filter === "below200") matchesAmount = d.amount < 200;
+                    return matchesName && matchesAmount;
+                });
+        }
+
+        function renderDonors() {
+            const filtered = getFilteredDonors();
+            const tbody = document.getElementById("donors-table-body");
+            const emptyState = document.getElementById("empty-state");
+            const clearBtn = document.getElementById("clear-search");
+            const searchVal = document.getElementById("search-input").value;
+
+            clearBtn.classList.toggle("hidden", !searchVal);
+
+            const totalFilteredAmount = filtered.reduce((sum, d) => sum + d.amount, 0);
+            document.getElementById("filtered-count").textContent = toMarathiDigits(filtered.length);
+            document.getElementById("filtered-total").textContent = formatINR(totalFilteredAmount);
+
+            if (filtered.length === 0) {
+                tbody.innerHTML = "";
+                emptyState.classList.remove("hidden");
+                return;
+            }
+
+            emptyState.classList.add("hidden");
+            tbody.innerHTML = filtered.map((d, index) => `
+                <tr class="${index % 2 === 0 ? 'bg-white' : 'bg-orange-50/30'} hover:bg-amber-50/80 transition">
+                    <td class="py-3 px-3 sm:px-5 text-center font-bold text-gray-600">${toMarathiDigits(d.srNo)}</td>
+                    <td class="py-3 px-3 sm:px-5 font-semibold text-gray-900">${d.name}</td>
+                    <td class="py-3 px-3 sm:px-5 text-right font-extrabold text-emerald-700 whitespace-nowrap">${formatINR(d.amount)}</td>
+                </tr>
+            `).join("");
+        }
+
+        function clearSearch() {
+            document.getElementById("search-input").value = "";
+            document.getElementById("amount-filter").value = "all";
+            renderDonors();
+        }
+
+        function downloadCSV() {
+            const rows = [["Sr No", "Donor Name", "Amount (INR)"]];
+            donorsData.forEach((d, idx) => {
+                rows.push([idx + 1, `"${d.name.replace(/"/g, '""')}"`, d.amount]);
+            });
+            rows.push(["", "Total Collected", 41786]);
+            rows.push(["", "Total Expense", 41775]);
+            rows.push(["", "Remaining Balance", 11]);
+
+            const csvContent = "\uFEFF" + rows.map(r => r.join(",")).join("\n");
+            const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "hanuman_mandir_chavarda_hisob.csv";
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        function openBillModal() {
+            const modal = document.getElementById("bill-modal");
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeBillModal() {
+            const modal = document.getElementById("bill-modal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") closeBillModal();
+        });
+
+        document.getElementById("search-input").addEventListener("input", renderDonors);
+        document.getElementById("amount-filter").addEventListener("change", renderDonors);
+
+        renderEquipment();
+        renderDonors();
+    </script>
+</body>
+</html>
